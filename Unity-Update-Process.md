@@ -1,1 +1,1 @@
-Current Unity Version Number: 2019.1
+Current Unity Version Number: 2019.1.0f2
